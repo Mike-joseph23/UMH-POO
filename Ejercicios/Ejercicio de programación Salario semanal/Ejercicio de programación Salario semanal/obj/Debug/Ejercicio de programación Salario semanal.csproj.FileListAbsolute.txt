@@ -1,0 +1,8 @@
+C:\Users\Mike Contreras\Documents\GitHub\UMH-POO\Ejercicios\Ejercicio de programación Salario semanal\Ejercicio de programación Salario semanal\obj\Debug\Ejercicio de programación Salario semanal.csproj.AssemblyReference.cache
+C:\Users\Mike Contreras\Documents\GitHub\UMH-POO\Ejercicios\Ejercicio de programación Salario semanal\Ejercicio de programación Salario semanal\obj\Debug\Ejercicio de programación Salario semanal.csproj.CoreCompileInputs.cache
+C:\Users\Mike Contreras\Documents\GitHub\UMH-POO\Ejercicios\Ejercicio de programación Salario semanal\Ejercicio de programación Salario semanal\bin\Debug\Ejercicio de programación Salario semanal.exe.config
+C:\Users\Mike Contreras\Documents\GitHub\UMH-POO\Ejercicios\Ejercicio de programación Salario semanal\Ejercicio de programación Salario semanal\bin\Debug\Ejercicio de programación Salario semanal.exe
+C:\Users\Mike Contreras\Documents\GitHub\UMH-POO\Ejercicios\Ejercicio de programación Salario semanal\Ejercicio de programación Salario semanal\bin\Debug\Ejercicio de programación Salario semanal.pdb
+C:\Users\Mike Contreras\Documents\GitHub\UMH-POO\Ejercicios\Ejercicio de programación Salario semanal\Ejercicio de programación Salario semanal\obj\Debug\Ejercicio de programación Salario semanal.exe
+C:\Users\Mike Contreras\Documents\GitHub\UMH-POO\Ejercicios\Ejercicio de programación Salario semanal\Ejercicio de programación Salario semanal\obj\Debug\Ejercicio de programación Salario semanal.pdb
+C:\Users\Mike Contreras\Documents\GitHub\UMH-POO\Ejercicios\Ejercicio de programación Salario semanal\Ejercicio de programación Salario semanal\obj\Debug\Ejercicio de programación Salario semanal.exe.config
